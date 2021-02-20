@@ -7,4 +7,4 @@ Ajánlott paraméterek:
 * Városok száma: 5
 * Körök száma: 6
 * Köridő: 15 perc
-* 500 pénz kezdőhitel, ami körönként 100 pénzzel nő, 10 %-os körönkénti kamattal
+* 500 pénz kezdőhitel, ami körönként 100 pénzzel nő, 10%-os körönkénti kamattal
