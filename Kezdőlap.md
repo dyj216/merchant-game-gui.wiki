@@ -1,0 +1,3 @@
+Ez a projekt a magyar cserkészek körében népszerű kereskedőjáték (vagy kalmárjáték) segítésére jött létre. Ebben a repoban a webes felhasználói felület kódja található.
+
+A felhasználói felület megtekinthető [itt](https://dyj216.github.io/merchant-game-gui/hu/). A teljes körű használatához a Beállítások alatt hozzá kell adni egy szerver API URL címet. A szerver wikije [itt](https://github.com/dyj216/merchant_game/wiki) érhető el.
